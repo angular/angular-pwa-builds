@@ -1,6 +1,6 @@
 {
   "name": "@angular/pwa",
-  "version": "22.4.0-next.1+sha-aee0bf2",
+  "version": "22.4.0-next.1+sha-1dce08e",
   "description": "PWA schematics for Angular",
   "keywords": [
     "Angular CLI",
@@ -17,12 +17,12 @@
     "save": false
   },
   "dependencies": {
-    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#aee0bf2",
-    "@schematics/angular": "github:angular/schematics-angular-builds#aee0bf2",
+    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#1dce08e",
+    "@schematics/angular": "github:angular/schematics-angular-builds#1dce08e",
     "parse5-html-rewriting-stream": "8.1.1"
   },
   "peerDependencies": {
-    "@angular/cli": "github:angular/cli-builds#aee0bf2"
+    "@angular/cli": "github:angular/cli-builds#1dce08e"
   },
   "peerDependenciesMeta": {
     "@angular/cli": {
